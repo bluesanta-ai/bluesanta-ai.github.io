@@ -1,0 +1,65 @@
+ArKoApp	com.bx.arkowordstudy	아랍어 단어장	https://bluesanta-ai.github.io/com.bx.arkowordstudy_privacy_policy.html
+CsKoApp	com.bx.cskowordstudy	체코어 단어장	https://bluesanta-ai.github.io/com.bx.cskowordstudy_privacy_policy.html
+DaKoApp	com.bx.dakowordstudy	덴마크어 단어장	https://bluesanta-ai.github.io/com.bx.dakowordstudy_privacy_policy.html
+DeKoApp	com.bx.dekowordstudy	독일어 단어장	https://bluesanta-ai.github.io/com.bx.dekowordstudy_privacy_policy.html
+ElKoApp	com.bx.elkowordstudy	그리스어 단어장	https://bluesanta-ai.github.io/com.bx.elkowordstudy_privacy_policy.html
+EnEnApp	com.bx.enenwordstudy	영영 단어장	https://bluesanta-ai.github.io/com.bx.enenwordstudy_privacy_policy.html
+EnKoApp	com.bx.enwordstudy	영어 단어장	https://bluesanta-ai.github.io/com.bx.enwordstudy_privacy_policy.html
+EsEnApp	com.bx.esenwordstudy	스페인어 단어 학습	https://bluesanta-ai.github.io/com.bx.esenwordstudy_privacy_policy.html
+EsKoApp	com.bx.eskowordstudy	스페인어 단어장	https://bluesanta-ai.github.io/com.bx.eskowordstudy_privacy_policy.html
+FaKoApp	com.bx.fakowordstudy	페르시아어 단어장	https://bluesanta-ai.github.io/com.bx.fakowordstudy_privacy_policy.html
+FiKoApp	com.bx.fikowordstudy	핀란드어 단어장	https://bluesanta-ai.github.io/com.bx.fikowordstudy_privacy_policy.html
+FrKoApp	com.bx.frkowordstudy	프랑스어 단어장	https://bluesanta-ai.github.io/com.bx.frkowordstudy_privacy_policy.html
+GrcKoApp	com.bx.grckowordstudy	고대 그리스어 단어장	https://bluesanta-ai.github.io/com.bx.grckowordstudy_privacy_policy.html
+HaKoApp	com.bx.hakowordstudy	하우사어 단어장	https://bluesanta-ai.github.io/com.bx.hakowordstudy_privacy_policy.html
+HanjaKoApp	com.bx.hanjawordstudy	급수 한자 단어장	https://bluesanta-ai.github.io/com.bx.hanjawordstudy_privacy_policy.html
+HboKoApp	com.bx.hbokowordstudy	고대 히브리어 단어장	https://bluesanta-ai.github.io/com.bx.hbokowordstudy_privacy_policy.html
+HeKoApp	com.bx.hekowordstudy	현대 히브리어 단어장	https://bluesanta-ai.github.io/com.bx.hekowordstudy_privacy_policy.html
+HiKoApp	com.bx.hikowordstudy	힌디어 단어장	https://bluesanta-ai.github.io/com.bx.hikowordstudy_privacy_policy.html
+HrKoApp	com.bx.hrkowordstudy	크로아티아어 단어장	https://bluesanta-ai.github.io/com.bx.hrkowordstudy_privacy_policy.html
+HuKoApp	com.bx.hukowordstudy	헝가리어 단어장	https://bluesanta-ai.github.io/com.bx.hukowordstudy_privacy_policy.html
+IdEnApp	com.bx.idenwordstudy	인도네시아어 단어 학습	https://bluesanta-ai.github.io/com.bx.idenwordstudy_privacy_policy.html
+IdKoApp	com.bx.idkowordstudy	인도네시아어 단어장	https://bluesanta-ai.github.io/com.bx.idkowordstudy_privacy_policy.html
+ItKoApp	com.bx.itkowordstudy	이탈리아어 단어장	https://bluesanta-ai.github.io/com.bx.itkowordstudy_privacy_policy.html
+JaEnApp	com.bx.jaenwordstudy	일본어 단어 학습	https://bluesanta-ai.github.io/com.bx.jaenwordstudy_privacy_policy.html
+JaKoApp	com.bx.jakowordstudy	일본어 단어장	https://bluesanta-ai.github.io/com.bx.jakowordstudy_privacy_policy.html
+KaKoApp	com.bx.kakowordstudy	조지아어 단어장	https://bluesanta-ai.github.io/com.bx.kakowordstudy_privacy_policy.html
+KkKoApp	com.bx.kkkowordstudy	카자흐어 단어장	https://bluesanta-ai.github.io/com.bx.kkkowordstudy_privacy_policy.html
+KmKoApp	com.bx.kmkowordstudy	캄보디아어 단어장	https://bluesanta-ai.github.io/com.bx.kmkowordstudy_privacy_policy.html
+KoKoApp	com.bx.kowordstudy	한국어 단어장	https://bluesanta-ai.github.io/com.bx.kowordstudy_privacy_policy.html
+LaKoApp	com.bx.lakowordstudy	라틴어 단어장	https://bluesanta-ai.github.io/com.bx.lakowordstudy_privacy_policy.html
+LoKoApp	com.bx.lokowordstudy	라오어 단어장	https://bluesanta-ai.github.io/com.bx.lokowordstudy_privacy_policy.html
+MnKoApp	com.bx.mnkowordstudy	몽골어 단어장	https://bluesanta-ai.github.io/com.bx.mnkowordstudy_privacy_policy.html
+MyKoApp	com.bx.mykowordstudy	미얀마어 단어장	https://bluesanta-ai.github.io/com.bx.mykowordstudy_privacy_policy.html
+NeKoApp	com.bx.nekowordstudy	네팔어 단어장	https://bluesanta-ai.github.io/com.bx.nekowordstudy_privacy_policy.html
+NlKoApp	com.bx.nlkowordstudy	네덜란드어 단어장	https://bluesanta-ai.github.io/com.bx.nlkowordstudy_privacy_policy.html
+NoKoApp	com.bx.nokowordstudy	노르웨이어 단어장	https://bluesanta-ai.github.io/com.bx.nokowordstudy_privacy_policy.html
+PlKoApp	com.bx.plkowordstudy	폴란드어 단어장	https://bluesanta-ai.github.io/com.bx.plkowordstudy_privacy_policy.html
+PtEnApp	com.bx.ptenwordstudy	포르투갈어 단어 학습	https://bluesanta-ai.github.io/com.bx.ptenwordstudy_privacy_policy.html
+PtKoApp	com.bx.ptkowordstudy	포르투갈어 단어장	https://bluesanta-ai.github.io/com.bx.ptkowordstudy_privacy_policy.html
+RoKoApp	com.bx.rokowordstudy	루마니아어 단어장	https://bluesanta-ai.github.io/com.bx.rokowordstudy_privacy_policy.html
+RuEnApp	com.bx.ruenwordstudy	러시아어 단어 학습	https://bluesanta-ai.github.io/com.bx.ruenwordstudy_privacy_policy.html
+RuKoApp	com.bx.rukowordstudy	러시아어 단어장	https://bluesanta-ai.github.io/com.bx.rukowordstudy_privacy_policy.html
+SqKoApp	com.bx.sqkowordstudy	알바니아어 단어장	https://bluesanta-ai.github.io/com.bx.sqkowordstudy_privacy_policy.html
+SvKoApp	com.bx.svkowordstudy	스웨덴어 단어장	https://bluesanta-ai.github.io/com.bx.svkowordstudy_privacy_policy.html
+SwKoApp	com.bx.swkowordstudy	스와힐리어 단어장	https://bluesanta-ai.github.io/com.bx.swkowordstudy_privacy_policy.html
+TetKoApp	com.bx.tetkowordstudy	테툼어 단어장	https://bluesanta-ai.github.io/com.bx.tetkowordstudy_privacy_policy.html
+ThEnApp	com.bx.thenwordstudy	태국어 단어 학습	https://bluesanta-ai.github.io/com.bx.thenwordstudy_privacy_policy.html
+ThKoApp	com.bx.thkowordstudy	태국어 단어장	https://bluesanta-ai.github.io/com.bx.thkowordstudy_privacy_policy.html
+TlKoApp	com.bx.tlkowordstudy	타갈로그어 단어장	https://bluesanta-ai.github.io/com.bx.tlkowordstudy_privacy_policy.html
+TrKoApp	com.bx.trkowordstudy	튀르키예어 단어장	https://bluesanta-ai.github.io/com.bx.trkowordstudy_privacy_policy.html
+UkKoApp	com.bx.ukkowordstudy	우크라이나어 단어장	https://bluesanta-ai.github.io/com.bx.ukkowordstudy_privacy_policy.html
+UrKoApp	com.bx.urkowordstudy	우르두어 단어장	https://bluesanta-ai.github.io/com.bx.urkowordstudy_privacy_policy.html
+UzKoApp	com.bx.uzkowordstudy	우즈베크어 단어장	https://bluesanta-ai.github.io/com.bx.uzkowordstudy_privacy_policy.html
+ViEnApp	com.bx.vienwordstudy	베트남어 단어 학습	https://bluesanta-ai.github.io/com.bx.vienwordstudy_privacy_policy.html
+ViKoApp	com.bx.vikowordstudy	베트남어 단어장	https://bluesanta-ai.github.io/com.bx.vikowordstudy_privacy_policy.html
+ZhEnApp	com.bx.zhenwordstudy	중국어 단어 학습	https://bluesanta-ai.github.io/com.bx.zhenwordstudy_privacy_policy.html
+ZhKoApp	com.bx.zhkowordstudy	중국어 단어장	https://bluesanta-ai.github.io/com.bx.zhkowordstudy_privacy_policy.html
+JlptKoApp	com.bx.jlptwordstudy	JLPT 일본어 단어장	https://bluesanta-ai.github.io/com.bx.jlptwordstudy_privacy_policy.html
+AzKoApp	com.bx.azkowordstudy	아제르바이잔어 단어장	https://bluesanta-ai.github.io/com.bx.azkowordstudy_privacy_policy.html
+BnKoApp	com.bx.bnkowordstudy	벵골어 단어장	https://bluesanta-ai.github.io/com.bx.bnkowordstudy_privacy_policy.html
+KyKoApp	com.bx.kykowordstudy	키르기스어 단어장	https://bluesanta-ai.github.io/com.bx.kykowordstudy_privacy_policy.html
+MsKoApp	com.bx.mskowordstudy	말레이어 단어장	https://bluesanta-ai.github.io/com.bx.mskowordstudy_privacy_policy.html
+SiKoApp	com.bx.sikowordstudy	싱할라어 단어장	https://bluesanta-ai.github.io/com.bx.sikowordstudy_privacy_policy.html
+TgKoApp	com.bx.tgkowordstudy	타지크어 단어장	https://bluesanta-ai.github.io/com.bx.tgkowordstudy_privacy_policy.html
+TkKoApp	com.bx.tkkowordstudy	투르크멘어 단어장	https://bluesanta-ai.github.io/com.bx.tkkowordstudy_privacy_policy.html
