@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>음식 찾기 개인정보처리방침</title>
+<style>
+  :root {
+    --bg: #FFF8EC; --surface: #FFFFFF; --text: #3B2A1E; --sub: #8A7566;
+    --accent: #C7461F; --line: #F0E1CC; --soft: #FFF1D6; --head: #E2572B; --head-sub: #FFE2D3;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #121417; --surface: #1C1F24; --text: #ECEFF3; --sub: #A2ABB6; --accent: #FF9A70; --line: #2C3138; --soft: #2A2420; --head: #8A2F14; --head-sub: #FFD3BF; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font-family: "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+         line-height: 1.75; font-size: 16px; word-break: keep-all; overflow-wrap: anywhere; }
+  header { background: var(--head); color: #fff; padding: 36px 20px 30px; }
+  header .inner, main { max-width: 760px; margin: 0 auto; }
+  header h1 { margin: 0; font-size: 1.6rem; letter-spacing: -0.5px; }
+  header p { margin: 6px 0 0; color: var(--head-sub); font-size: 0.95rem; }
+  main { padding: 24px 16px 60px; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 22px 22px 14px; margin-bottom: 16px; }
+  h2 { font-size: 1.12rem; color: var(--accent); margin: 0 0 10px; }
+  p, li { margin: 0 0 10px; }
+  ul { padding-left: 20px; margin: 0 0 10px; }
+  table { width: 100%; border-collapse: collapse; margin: 6px 0 14px; font-size: 0.93rem; }
+  th, td { border: 1px solid var(--line); padding: 9px 10px; text-align: left; vertical-align: top; }
+  th { background: var(--soft); color: var(--accent); white-space: nowrap; }
+  .table-wrap { overflow-x: auto; }
+  .sub { color: var(--sub); font-size: 0.92rem; }
+  a { color: var(--accent); }
+  footer { text-align: center; color: var(--sub); font-size: 0.85rem; padding: 10px 16px 40px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="inner">
+    <h1>음식 찾기 개인정보처리방침</h1>
+    <p>Food Finder · 시행일 2026년 12월 14일</p>
+  </div>
+</header>
+
+<main>
+  <div class="card">
+    <p>파란산타(이하 "개발자")는 안드로이드 앱 <b>음식 찾기</b>(영문명 Food Finder, 패키지명 com.bx.foodsnap, 이하 "앱")을 이용하는 분의 개인정보를 소중히 여기며, 「개인정보 보호법」 등 관련 법령을 지킵니다. 이 방침은 앱이 어떤 정보를 어떻게 다루는지 설명합니다.</p>
+    <p class="sub">앱은 회원가입이나 로그인 기능이 없습니다. 음식 사진 인식과 음식 정보(레시피·칼로리·이야기) 조회는 모두 기기 안에서 처리되며, 이용자가 찍거나 고른 사진을 개발자의 서버나 외부로 보내지 않습니다.</p>
+  </div>
+
+  <div class="card">
+    <h2>1. 처리하는 정보와 목적</h2>
+    <div class="table-wrap">
+    <table>
+      <tr><th>구분</th><th>정보 항목</th><th>목적</th><th>처리 위치</th></tr>
+      <tr><td>음식 사진</td><td>이용자가 카메라로 찍거나 갤러리에서 고른 사진 1장</td><td>사진 속 음식을 인식하기 위해 (기기 안의 인공지능 모델로 분석)</td><td>이용자 기기 안에서만 처리 (전송·업로드하지 않음)</td></tr>
+      <tr><td>인식 결과</td><td>인식된 음식 이름, 신뢰도, 사진 속 위치</td><td>결과와 음식 정보를 화면에 보여 주기 위해</td><td>기기 안에서만 처리, 앱을 닫으면 남지 않음</td></tr>
+      <tr><td>앱 설정</td><td>앱 표시 언어, 광고 동의 상태</td><td>앱을 이용자가 고른 언어로 보여 주고 광고 동의를 기억하기 위해</td><td>이용자 기기 안에 저장</td></tr>
+      <tr><td>광고 관련 정보</td><td>광고 ID, 기기 정보(모델·OS 버전 등), IP 주소(대략적인 위치 추정에 쓰일 수 있음), 광고 조회·클릭 기록, 진단 정보</td><td>광고 표시와 광고 성과 측정, 부정 사용 방지 (Google AdMob)</td><td>Google이 수집·처리</td></tr>
+    </table>
+    </div>
+    <p>개발자는 이름, 전화번호, 이메일, 연락처, 정확한 위치 정보를 수집하지 않습니다. 사진에 담긴 위치 정보(EXIF) 등도 읽어서 보관하거나 보내지 않습니다.</p>
+  </div>
+
+  <div class="card">
+    <h2>2. 사진의 처리 방식</h2>
+    <ul>
+      <li><b>사진 찍기</b>: 기기의 기본 카메라 앱을 열어 촬영합니다. 촬영한 사진은 앱 전용 임시 폴더(캐시)의 파일 1개에 저장되며, 다음 촬영 때 덮어써집니다. 이 파일은 갤러리에 저장되지 않으며 다른 앱이 볼 수 없습니다.</li>
+      <li><b>갤러리에서 고르기</b>: 안드로이드 시스템 사진 선택기를 사용하므로, 앱은 이용자가 고른 사진 1장에만 접근하고 저장소 전체에는 접근하지 않습니다.</li>
+      <li>사진 분석은 앱에 내장된 인공지능 모델이 기기 안에서 수행하며, 인터넷 연결이 없어도 동작합니다.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>3. 음식 정보에 관한 안내</h2>
+    <p>앱에서 보여 주는 음식 설명·레시피·유래·이야기는 인공지능(AI)의 도움을 받아 작성한 참고용 정보이고, 칼로리와 영양 성분은 식품의약품안전처 「전국통합식품영양성분정보(음식)」와 미국 농무부(USDA) FoodData Central의 공개 자료를 바탕으로 한 추정값입니다. 알레르기 유발 재료는 실제 조리 방식과 재료에 따라 다를 수 있으니 섭취 전에 반드시 확인해 주세요. 이 정보는 의료·영양 상담을 대신하지 않습니다.</p>
+  </div>
+
+  <div class="card">
+    <h2>4. 광고 (Google AdMob)</h2>
+    <p>앱은 무료로 제공되며 화면 하단에 Google AdMob 배너 광고를 표시합니다. 광고 표시 과정에서 Google이 광고 ID 등 위 표의 정보를 수집할 수 있으며, 이는 Google의 개인정보처리방침에 따라 처리됩니다. 이용자의 사진이나 인식 결과는 광고에 쓰이지 않으며 Google에 전달되지 않습니다.</p>
+    <ul>
+      <li>Google 개인정보처리방침: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a></li>
+      <li>Google이 파트너 앱의 정보를 사용하는 방식: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">https://policies.google.com/technologies/partner-sites</a></li>
+    </ul>
+    <p>유럽경제지역(EEA), 영국, 스위스 등 동의가 필요한 지역에서는 앱을 처음 실행할 때 광고 개인정보 동의 창이 표시됩니다.</p>
+    <p>맞춤 광고를 원하지 않으면 기기의 <b>설정 › Google › 광고</b>(기기마다 다를 수 있음)에서 광고 ID를 삭제하거나 재설정할 수 있습니다.</p>
+  </div>
+
+  <div class="card">
+    <h2>5. 앱 권한</h2>
+    <div class="table-wrap">
+    <table>
+      <tr><th>권한</th><th>사용 목적</th><th>필수 여부</th></tr>
+      <tr><td>인터넷·네트워크 상태</td><td>광고 표시 (사진 인식에는 쓰지 않음)</td><td>자동 허용</td></tr>
+      <tr><td>광고 ID</td><td>광고 표시와 성과 측정 (Google AdMob)</td><td>자동 허용 (기기 설정에서 광고 ID 삭제 가능)</td></tr>
+    </table>
+    </div>
+    <p>앱은 카메라 권한을 따로 요청하지 않습니다(기기의 카메라 앱을 통해 촬영). 마이크, 저장소, 위치, 연락처 권한도 요청하지 않습니다.</p>
+  </div>
+
+  <div class="card">
+    <h2>6. 보유 기간과 파기</h2>
+    <p>분석한 사진과 인식 결과는 화면을 닫거나 앱을 종료하면 메모리에서 사라집니다. 촬영용 임시 파일은 다음 촬영 때 덮어써지며, 앱 데이터(캐시)를 삭제하거나 앱을 삭제하면 앱 설정과 함께 모두 삭제됩니다. 개발자는 이 정보를 별도로 보관하지 않습니다.</p>
+    <p>Google이 수집한 광고 관련 정보의 보유 기간은 Google의 정책을 따릅니다.</p>
+  </div>
+
+  <div class="card">
+    <h2>7. 제3자 제공과 처리 위탁</h2>
+    <p>개발자는 이용자의 개인정보를 제3자에게 판매하거나 제공하지 않습니다. 다만 아래 서비스를 이용합니다.</p>
+    <div class="table-wrap">
+    <table>
+      <tr><th>업체</th><th>내용</th></tr>
+      <tr><td>Google LLC (AdMob, 동의 관리 UMP)</td><td>광고 표시, 광고 성과 측정, 부정 클릭 방지, 광고 개인정보 동의 관리</td></tr>
+    </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>8. 아동의 개인정보</h2>
+    <p>앱은 아동을 주요 대상으로 하지 않으며, 만 14세 미만 아동의 개인정보를 알면서 수집하지 않습니다.</p>
+  </div>
+
+  <div class="card">
+    <h2>9. 이용자의 권리</h2>
+    <p>앱은 이용자의 사진이나 개인정보를 개발자 쪽에 보관하지 않으므로 개발자가 열람·정정·삭제해 드릴 정보가 없습니다. 기기 안의 데이터는 앱 정보 화면에서 저장공간·캐시를 삭제해 지울 수 있고, 광고 관련 정보는 기기 설정에서 광고 ID를 삭제·재설정해 관리할 수 있습니다. 개인정보와 관련해 궁금한 점이나 요청이 있으면 아래 연락처로 문의해 주세요.</p>
+  </div>
+
+  <div class="card">
+    <h2>10. 개인정보 보호 책임자</h2>
+    <ul>
+      <li>개발자: 파란산타</li>
+      <li>이메일: <a href="mailto:mybluexmas@gmail.com">mybluexmas@gmail.com</a></li>
+    </ul>
+    <p class="sub">개인정보 침해에 대한 신고나 상담은 개인정보침해신고센터(privacy.kisa.or.kr, 국번 없이 118)에도 할 수 있습니다.</p>
+  </div>
+
+  <div class="card">
+    <h2>11. 방침의 변경</h2>
+    <p>이 방침이 바뀌면 이 페이지에 바뀐 내용과 시행일을 알려 드립니다.</p>
+    <p class="sub">시행일: 2026년 12월 14일</p>
+  </div>
+
+  <div class="card">
+    <h2>Privacy Policy (English summary)</h2>
+    <p>Food Finder (com.bx.foodsnap) has no account or login. Food recognition and food information (recipes, calories, stories) are processed entirely on your device by a built-in AI model. Photos you take or choose are never uploaded or sent to the developer or any server.</p>
+    <p>Taking a photo opens your device's camera app; the photo is saved to a single temporary file in the app's private cache and overwritten on the next capture. Choosing from the gallery uses the Android system photo picker, so the app only accesses the one photo you select. Analysis results are discarded when you leave the screen.</p>
+    <p>Food descriptions and recipes were written with AI assistance and are for reference only; calorie and nutrition values are estimates based on public data from the Korean Ministry of Food and Drug Safety and USDA FoodData Central. Allergens may vary with ingredients, so please check before eating.</p>
+    <p>The app shows banner ads through Google AdMob. Google may collect the advertising ID, device information, IP address (which may be used to infer approximate location), ad interaction data and diagnostics under the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>. Your photos and results are not used for ads. In regions where consent is required (EEA, UK, Switzerland), a consent form is shown when the app first starts.</p>
+    <p>Permissions: internet and advertising ID (ads) only. The app does not request camera (it uses your camera app), microphone, storage, location or contacts permissions. The app is not directed to children under 14. Contact: <a href="mailto:mybluexmas@gmail.com">mybluexmas@gmail.com</a></p>
+  </div>
+</main>
+<footer>© 2026 파란산타 · 음식 찾기 (Food Finder)</footer>
+</body>
+</html>
